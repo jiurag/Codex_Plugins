@@ -15,18 +15,6 @@
         "authentication": "ON_INSTALL"
       },
       "category": "开发工具"
-    },
-    {
-      "name": "todoist",
-      "source": {
-        "source": "local",
-        "path": "./plugins/todoist"
-      },
-      "policy": {
-        "installation": "AVAILABLE",
-        "authentication": "ON_INSTALL"
-      },
-      "category": "效率工具"
     }
   ]
 }
